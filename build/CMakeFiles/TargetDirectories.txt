@@ -1,0 +1,5 @@
+/Users/numwan/Documents/Remix/bitbucket/rs-traffic-admin/vendor/boringssl-src/build/CMakeFiles/crypto.dir
+/Users/numwan/Documents/Remix/bitbucket/rs-traffic-admin/vendor/boringssl-src/build/CMakeFiles/ssl.dir
+/Users/numwan/Documents/Remix/bitbucket/rs-traffic-admin/vendor/boringssl-src/build/CMakeFiles/bssl.dir
+/Users/numwan/Documents/Remix/bitbucket/rs-traffic-admin/vendor/boringssl-src/build/CMakeFiles/edit_cache.dir
+/Users/numwan/Documents/Remix/bitbucket/rs-traffic-admin/vendor/boringssl-src/build/CMakeFiles/rebuild_cache.dir
